@@ -264,7 +264,7 @@ body.light .cd-box   { background: rgba(255,105,180,0.08); border-color: rgba(25
   <button onclick="checkPass()">Unlock ❤️</button>
 </div>
 
-<!-- SCREEN 1: Countdown (COMMENTED OUT FOR TESTING)
+<!-- SCREEN 1: Countdown -->
 <div class="screen" id="screen1">
   <p class="cd-title">🎂 Mili's Birthday Countdown</p>
   <p class="cd-subtitle" id="cd-subtitle">May 29 is almost here...</p>
@@ -276,7 +276,7 @@ body.light .cd-box   { background: rgba(255,105,180,0.08); border-color: rgba(25
   </div>
   <p class="cd-bday-msg" id="cd-bday-msg" style="display:none">🎉 It's Mili's Birthday! 🎉</p>
   <button id="cd-enter-btn" onclick="show(2)" style="display:none;margin-top:20px;">Open her surprise 🎁</button>
--->
+</div>
 
 <!-- SCREEN 2: Welcome -->
 <div class="screen" id="screen2">
@@ -420,9 +420,8 @@ function checkPass() {
   const val = document.getElementById("pass").value.trim().toLowerCase();
   if (val === "mili") {
     startMusic();
-    show(2); // TIMER COMMENTED OUT — goes straight to welcome
-    // show(1);
-    // startCountdown();
+    show(1);
+    startCountdown();
   } else {
     const err = document.getElementById("error");
     err.innerText = "Wrong password 😝";
